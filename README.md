@@ -18,5 +18,5 @@ The output files generated for each participant include:
 3. total hemoglobin (_totalHb.csv)
 4. sampling frequency information (_fs.csv)
 5. a saved MATLAB .nirs structure containing intermediate preprocessing outputs
-6. 
+   
 The scripts also include automatic looping across all dyads, basic error handling, and logging messages to track preprocessing progress.
